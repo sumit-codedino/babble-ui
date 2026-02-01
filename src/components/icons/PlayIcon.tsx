@@ -1,0 +1,35 @@
+import React from "react";
+
+interface PlayIconProps {
+    stroke?: string;
+    className?: string;
+}
+
+export const PlayIcon: React.FC<PlayIconProps> = ({
+    stroke = "#141414",
+    className,
+}) => {
+    return (
+        <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            className={className}
+        >
+            <path
+                fillRule="evenodd"
+                clipRule="evenodd"
+                d="M7 4V20L20 12L7 4Z"
+                stroke={stroke}
+                strokeWidth="1.75"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+            />
+        </svg>
+    );
+};
+
+export default PlayIcon;
+
